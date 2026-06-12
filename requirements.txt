@@ -1,0 +1,12 @@
+pandas
+numpy
+openpyxl
+pyarrow
+requests
+python-dotenv
+pyyaml
+matplotlib
+plotly
+jupyter
+ipykernel
+scikit-learn
